@@ -1,0 +1,273 @@
+:root {
+    --bg-dark: #1a222c;
+    --text-main: #333333;
+    --text-muted: #555555;
+    --accent: #1a222c;
+    --border-light: #e5e7eb;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-main);
+    line-height: 1.65;
+}
+
+/* HERO SECTION */
+#particles-js {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 520px;
+    background-color: var(--bg-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#particles-js canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.header-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: #ffffff;
+    padding: 0 20px;
+}
+
+.site-title {
+    display: block;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.site-description {
+    display: block;
+    font-size: clamp(1.1rem, 2.5vw, 1.75rem);
+    font-weight: 300;
+    margin-top: 8px;
+    color: #d1d5db;
+}
+
+.header-icons {
+    margin: 24px 0;
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.header-icons a {
+    color: #ffffff;
+    width: 44px;
+    height: 44px;
+    border: 1.5px solid rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.header-icons a:hover {
+    background-color: #ffffff;
+    color: var(--bg-dark);
+}
+
+.header-links {
+    margin-top: 16px;
+    font-size: 1.05rem;
+}
+
+.header-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.header-links a:hover {
+    border-bottom-color: #ffffff;
+}
+
+.down {
+    position: absolute;
+    bottom: 24px;
+    z-index: 2;
+    color: #ffffff;
+    font-size: 1.6rem;
+    text-decoration: none;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(6px);
+    }
+}
+
+/* CONTAINER & SECTIONS */
+.container {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 56px;
+    font-weight: 600;
+}
+
+/* ABOUT & AVATAR */
+.user-details {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 64px;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.user-details p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+}
+
+/* THREE PILLARS */
+.user-pillars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px;
+    text-align: center;
+}
+
+.pillar h2 {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+}
+
+.pillar-icons {
+    font-size: 2.4rem;
+    color: var(--bg-dark);
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.pillar p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+/* FEATURED PROJECTS */
+#projects {
+    border-top: 1px solid var(--border-light);
+}
+
+.project-row {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    margin-bottom: 72px;
+}
+
+.project-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.project-text,
+.project-image {
+    flex: 1;
+}
+
+.project-text h3 {
+    font-size: 1.5rem;
+    margin-bottom: 14px;
+}
+
+.project-text p {
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.project-image img {
+    width: 100%;
+    border-radius: 6px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    display: block;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.project-btn {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1.5px solid var(--bg-dark);
+    border-radius: 4px;
+    color: var(--bg-dark);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.project-btn:hover {
+    background-color: var(--bg-dark);
+    color: #ffffff;
+}
+
+/* FOOTER */
+.footer {
+    background-color: var(--bg-dark);
+    color: #d1d5db;
+    text-align: center;
+    padding: 28px 20px;
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 768px) {
+    .user-pillars {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .project-row,
+    .project-row.reverse {
+        flex-direction: column-reverse;
+        gap: 24px;
+    }
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Name | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+    <!-- HERO HEADER WITH PARTICLES -->
+    <header id="particles-js">
+        <div class="header-content">
+            <h1>
+                <span class="site-title">Your Name</span>
+                <span class="site-description">Your Role / Specialization</span>
+            </h1>
+            <div class="header-icons">
+                <a aria-label="Send email" href="mailto:you@example.com"><i class="icon fa-solid fa-envelope"></i></a>
+                <a aria-label="LinkedIn" target="_blank" rel="noopener" href="https://linkedin.com/in/your-handle"><i
+                        class="icon fa-brands fa-linkedin-in"></i></a>
+                <a aria-label="GitHub" target="_blank" rel="noopener" href="https://github.com/your-username"><i
+                        class="icon fa-brands fa-github"></i></a>
+            </div>
+            <div class="header-links">
+                <a class="link" href="#about">About</a>
+                <span>·</span>
+                <a class="link" href="#projects">Projects</a>
+            </div>
+        </div>
+        <a class="down" href="#about" aria-label="Scroll down">
+            <i class="icon fa-solid fa-chevron-down"></i>
+        </a>
+    </header>
+
+    <!-- ABOUT & 3 CORE PILLARS -->
+    <section id="about" class="container">
+        <div class="user-details">
+            <img src="assets/img/avatar.jpg" alt="Your Name" class="avatar" />
+            <p>
+                Hi, I'm Your Name. I'm a [Your Role] based in [City]. Write a concise 3–4 sentence summary of your
+                background, what problems you enjoy solving, and how people can get in touch with you.
+            </p>
+        </div>
+
+        <div class="user-pillars">
+            <div class="pillar">
+                <h2>Analyzing</h2>
+                <div class="pillar-icons">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <i class="fa-solid fa-database"></i>
+                </div>
+                <p>Describe how you explore data, research problems, or uncover insights that guide decisions.</p>
+            </div>
+
+            <div class="pillar">
+                <h2>Developing</h2>
+                <div class="pillar-icons">
+                    <i class="fa-solid fa-code"></i>
+                    <i class="fa-solid fa-server"></i>
+                </div>
+                <p>Describe the tools, models, or applications you engineer and deploy into production.</p>
+            </div>
+
+            <div class="pillar">
+                <h2>Communicating</h2>
+                <div class="pillar-icons">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                </div>
+                <p>Describe how you write, visualize, or present technical concepts clearly to any audience.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section id="projects" class="container">
+        <h2 class="section-heading">Featured Projects</h2>
+
+        <!-- Project 1 (Image Right) -->
+        <article class="project-row">
+            <div class="project-text">
+                <h3>Project One Title</h3>
+                <p>
+                    Briefly explain what this project does, the problem it solves, and the technologies used. Keep it
+                    focused on outcomes and clarity.
+                </p>
+                <div class="project-links">
+                    <a class="project-btn" href="https://github.com/your-username/project-1" target="_blank"
+                        rel="noopener">Check it out</a>
+                </div>
+            </div>
+            <div class="project-image">
+                <img src="assets/img/project-1.png" alt="Project One Preview" />
+            </div>
+        </article>
+
+        <!-- Project 2 (Image Left via reverse class) -->
+        <article class="project-row reverse">
+            <div class="project-text">
+                <h3>Project Two Title</h3>
+                <p>
+                    Briefly explain your second featured project. Alternating left and right layouts creates visual
+                    rhythm as visitors scroll down the page.
+                </p>
+                <div class="project-links">
+                    <a class="project-btn" href="https://your-demo-link.com" target="_blank" rel="noopener">Live
+                        Demo</a>
+                    <a class="project-btn" href="https://github.com/your-username/project-2" target="_blank"
+                        rel="noopener">Source Code</a>
+                </div>
+            </div>
+            <div class="project-image">
+                <img src="assets/img/project-2.png" alt="Project Two Preview" />
+            </div>
+        </article>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 Your Name</p>
+    </footer>
+
+    <!-- PARTICLES.JS LIBRARY & CONFIG -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
