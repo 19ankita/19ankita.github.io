@@ -244,8 +244,21 @@ html {
     margin-bottom: 24px;
 }
 
-.thesis-cta {
-    margin-top: 4px;
+/* PILL BUTTON (shared by Thesis CTA & Other Interests) */
+.interest-pill {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid #a87b82;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    color: #7c4d55;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.interest-pill:hover {
+    background-color: #7c4d55;
+    color: #ffffff;
 }
 
 /* FEATURED PROJECTS — 4-COLUMN GRID */
@@ -307,7 +320,6 @@ html {
     color: var(--text-main);
 }
 
-
 /* FOOTER */
 .footer {
     background-color: var(--bg-dark);
@@ -331,9 +343,15 @@ html {
         gap: 40px;
     }
 
-    .interests-row {
+    .thesis-highlight {
         flex-direction: column;
         gap: 24px;
+        margin-bottom: 44px;
+    }
+
+    .thesis-image,
+    .thesis-details {
+        width: 100%;
     }
 }
 
@@ -342,15 +360,4 @@ html {
         grid-template-columns: 1fr;
         gap: 28px;
     }
-}
-
-.thesis-highlight {
-    flex-direction: column;
-    gap: 24px;
-    margin-bottom: 44px;
-}
-
-.thesis-image,
-.thesis-details {
-    width: 100%;
 }
