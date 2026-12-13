@@ -140,6 +140,14 @@ html {
     font-weight: 600;
 }
 
+.section-intro {
+    max-width: 660px;
+    margin: -32px auto 44px;
+    text-align: center;
+    font-size: 0.98rem;
+    color: var(--text-muted);
+}
+
 /* ABOUT & AVATAR */
 .user-details {
     text-align: center;
