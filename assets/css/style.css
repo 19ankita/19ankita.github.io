@@ -188,65 +188,59 @@ html {
     color: var(--text-muted);
 }
 
-/* FEATURED PROJECTS */
+/* FEATURED PROJECTS — 4-COLUMN GRID */
 #projects {
     border-top: 1px solid var(--border-light);
 }
 
-.project-row {
-    display: flex;
-    align-items: center;
-    gap: 48px;
-    margin-bottom: 72px;
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
 }
 
-.project-row.reverse {
-    flex-direction: row-reverse;
-}
-
-.project-text,
-.project-image {
-    flex: 1;
-}
-
-.project-text h3 {
-    font-size: 1.5rem;
-    margin-bottom: 14px;
-}
-
-.project-text p {
-    color: var(--text-muted);
-    margin-bottom: 20px;
-}
-
-.project-image img {
-    width: 100%;
-    border-radius: 6px;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+.project-card {
     display: block;
-}
-
-.project-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.project-btn {
-    display: inline-block;
-    padding: 9px 18px;
-    border: 1.5px solid var(--bg-dark);
-    border-radius: 4px;
-    color: var(--bg-dark);
     text-decoration: none;
-    font-size: 0.9rem;
-    font-weight: 600;
-    transition: all 0.2s ease;
+    color: inherit;
 }
 
-.project-btn:hover {
-    background-color: var(--bg-dark);
-    color: #ffffff;
+.project-thumb {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 2px;
+    background-color: #f3f4f6;
+}
+
+.project-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.project-card:hover .project-thumb img,
+.project-card:focus-visible .project-thumb img {
+    transform: scale(1.04);
+    filter: brightness(0.92);
+}
+
+.project-title {
+    margin-top: 12px;
+    font-size: 0.92rem;
+    font-weight: 400;
+    color: var(--text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    transition: color 0.2s ease;
+}
+
+.project-card:hover .project-title,
+.project-card:focus-visible .project-title {
+    color: var(--text-main);
 }
 
 /* OTHER INTERESTS */
@@ -320,15 +314,28 @@ html {
 }
 
 /* RESPONSIVE BREAKPOINTS */
+@media (max-width: 1024px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+}
+
 @media (max-width: 768px) {
     .user-pillars {
         grid-template-columns: 1fr;
         gap: 40px;
     }
 
-    .project-row,
-    .project-row.reverse .interests-row {
-        flex-direction: column-reverse;
+    .interests-row {
+        flex-direction: column;
         gap: 24px;
+    }
+}
+
+@media (max-width: 520px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
     }
 }
