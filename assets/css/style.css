@@ -263,57 +263,69 @@ html {
     color: var(--text-main);
 }
 
-/* CERTIFICATES SECTION */
+/* CERTIFICATES SECTION — TWO-COLUMN FEATURE ROWS */
 #certificates {
     border-top: 1px solid var(--border-light);
 }
 
-.certificates-list {
-    max-width: 780px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
-.certificate-item {
+.certificate-row {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    padding: 18px 24px;
-    border: 1px solid var(--border-light);
-    border-radius: 6px;
-    background-color: #ffffff;
-    text-decoration: none;
-    color: inherit;
-    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    gap: 56px;
+    margin-bottom: 64px;
 }
 
-.certificate-item:hover,
-.certificate-item:focus-visible {
-    border-color: var(--bg-dark);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+.certificate-row:last-child {
+    margin-bottom: 0;
+}
+
+.certificate-image {
+    flex: 1.05;
+}
+
+.certificate-image img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.certificate-content {
+    flex: 1;
 }
 
 .certificate-title {
-    font-size: 1.05rem;
-    font-weight: 600;
+    font-size: 1.65rem;
+    font-weight: 400;
+    line-height: 1.3;
     color: var(--text-main);
-    margin-bottom: 4px;
+    margin-bottom: 16px;
 }
 
-.certificate-issuer {
-    font-size: 0.9rem;
+.certificate-desc {
+    font-size: 1rem;
+    line-height: 1.65;
     color: var(--text-muted);
+    margin-bottom: 24px;
 }
 
-.certificate-link-label {
-    font-size: 0.88rem;
-    font-weight: 500;
-    color: var(--bg-dark);
-    white-space: nowrap;
+.certificate-btn {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid #a87b82;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    color: #7c4d55;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.certificate-btn:hover,
+.certificate-btn:focus-visible {
+    background-color: #7c4d55;
+    color: #ffffff;
 }
 
 /* FOOTER */
@@ -347,10 +359,15 @@ html {
     }
 
 
-    .certificate-item {
+    .certificate-row {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 10px;
+        gap: 24px;
+        margin-bottom: 48px;
+    }
+
+    .certificate-image,
+    .certificate-content {
+        width: 100%;
     }
 
 }
