@@ -207,15 +207,15 @@ html {
 
 .project-thumb {
     width: 100%;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 4 / 3;
     overflow: hidden;
     border-radius: 2px;
     background-color: #f3f4f6;
 }
 
 .project-thumb img {
-    width: 150px;
-    height: 150px;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
     display: block;
     transition: transform 0.3s ease, filter 0.3s ease;
@@ -243,66 +243,6 @@ html {
     color: var(--text-main);
 }
 
-/* OTHER INTERESTS */
-.interests-section {
-    border-top: 1px solid var(--border-light);
-}
-
-.interests-row {
-    display: flex;
-    align-items: center;
-    gap: 56px;
-}
-
-.interests-image {
-    flex: 1.15;
-}
-
-.interests-image img {
-    width: 100%;
-    border-radius: 10px;
-    display: block;
-    object-fit: cover;
-}
-
-.interests-content {
-    flex: 1;
-}
-
-.interests-content h2 {
-    font-size: 1.9rem;
-    font-weight: 400;
-    color: var(--text-main);
-    margin-bottom: 18px;
-}
-
-.interests-content p {
-    font-size: 1.05rem;
-    color: var(--text-muted);
-    margin-bottom: 28px;
-}
-
-.interests-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.interest-pill {
-    display: inline-block;
-    padding: 8px 18px;
-    border: 1px solid #8c6d73;
-    border-radius: 12px;
-    color: #5a5255;
-    text-decoration: none;
-    font-size: 0.95rem;
-    transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.interest-pill:hover {
-    background-color: #8c6d73;
-    color: #ffffff;
-}
 
 /* FOOTER */
 .footer {
