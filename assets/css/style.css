@@ -196,69 +196,11 @@ html {
     color: var(--text-muted);
 }
 
-/* THESIS HIGHLIGHT ROW */
-.thesis-highlight {
-    display: flex;
-    align-items: center;
-    gap: 48px;
-    margin-bottom: 56px;
-}
-
-.thesis-image {
-    flex: 1.15;
-}
-
-.thesis-image img {
-    width: 100%;
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-    border-radius: 10px;
-    display: block;
-}
-
-.thesis-details {
-    flex: 1;
-}
-
-.thesis-badge {
-    display: inline-block;
-    font-size: 0.78rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--text-muted);
-    margin-bottom: 8px;
-}
-
-.thesis-title {
-    font-size: 1.65rem;
-    font-weight: 400;
-    line-height: 1.3;
-    color: var(--text-main);
-    margin-bottom: 14px;
-}
-
-.thesis-summary {
-    font-size: 1rem;
-    color: var(--text-muted);
-    margin-bottom: 24px;
-}
-
-/* PILL BUTTON (shared by Thesis CTA & Other Interests) */
-.interest-pill {
-    display: inline-block;
-    padding: 9px 18px;
-    border: 1px solid #a87b82;
-    border-radius: 10px;
-    font-size: 0.92rem;
-    color: #7c4d55;
-    text-decoration: none;
-    transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.interest-pill:hover {
-    background-color: #7c4d55;
-    color: #ffffff;
+/* THESIS PROJECT ROW */
+.thesis-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin-bottom: 36px;
 }
 
 /* FEATURED PROJECTS — 4-COLUMN GRID */
@@ -278,6 +220,7 @@ html {
     display: block;
     text-decoration: none;
     color: inherit;
+    cursor: pointer;
 }
 
 .project-thumb {
@@ -341,17 +284,6 @@ html {
     .user-pillars {
         grid-template-columns: 1fr;
         gap: 40px;
-    }
-
-    .thesis-highlight {
-        flex-direction: column;
-        gap: 24px;
-        margin-bottom: 44px;
-    }
-
-    .thesis-image,
-    .thesis-details {
-        width: 100%;
     }
 }
 
