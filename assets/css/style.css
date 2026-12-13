@@ -214,8 +214,8 @@ html {
 }
 
 .project-thumb img {
-    width: 100%;
-    height: 100%;
+    width: 150px;
+    height: 150px;
     object-fit: cover;
     display: block;
     transition: transform 0.3s ease, filter 0.3s ease;
