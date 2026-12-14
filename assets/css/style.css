@@ -1,16 +1,16 @@
 :root {
-    --bg-dark: #1e1b4b;
-    --hero-bg: linear-gradient(135deg, #1e1b4b 0%, #312e81 55%, #0369a1 100%);
-    --page-bg: #f6f8fc;
+    --bg-dark: #042f2e;
+    --hero-bg: linear-gradient(135deg, #042f2e 0%, #0f766e 58%, #0d9488 100%);
+    --page-bg: #f7faf9;
     --surface-bg: #ffffff;
-    --surface-subtle: #e0f2fe;
-    --text-main: #111827;
-    --text-muted: #4b5563;
-    --accent: #d97706;
-    --accent-hover: #b45309;
-    --accent-soft: #e0f2fe;
-    --accent-border: #f59e0b;
-    --border-light: #dbe3ef;
+    --surface-subtle: #f0fdfa;
+    --text-main: #132a29;
+    --text-muted: #4b6362;
+    --accent: #e11d48;
+    --accent-hover: #be123c;
+    --accent-soft: #ffe4e6;
+    --accent-border: #fb7185;
+    --border-light: #d8e6e4;
 }
 
 * {
@@ -72,7 +72,7 @@ html {
     font-size: clamp(1.1rem, 2.5vw, 1.75rem);
     font-weight: 300;
     margin-top: 8px;
-    color: var(--accent-soft);
+    color: #ccfbf1;
 }
 
 .header-icons {
@@ -121,7 +121,7 @@ html {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-    box-shadow: 0 4px 12px rgba(30, 27, 75, 0.25);
+    box-shadow: 0 4px 12px rgba(4, 47, 46, 0.25);
     transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
 }
 
@@ -145,7 +145,7 @@ html {
 }
 
 .header-links a:hover {
-    border-bottom-color: var(--accent-border);
+    border-bottom-color: #99f6e4;
 }
 
 .down {
@@ -207,7 +207,7 @@ html {
     object-fit: cover;
     margin-bottom: 24px;
     border: 3px solid var(--surface-bg);
-    box-shadow: 0 8px 24px rgba(30, 27, 75, 0.14);
+    box-shadow: 0 8px 24px rgba(4, 47, 46, 0.14);
 }
 
 .user-details p {
@@ -349,7 +349,7 @@ html {
 .certificate-row:hover {
     border-color: var(--accent-border);
     transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(30, 27, 75, 0.06);
+    box-shadow: 0 6px 18px rgba(4, 47, 46, 0.06);
 }
 
 .certificate-title {
@@ -452,7 +452,7 @@ html {
 .footer {
     background: var(--hero-bg);
     background-color: var(--bg-dark);
-    color: var(--accent-soft);
+    color: #ccfbf1;
     text-align: center;
     padding: 28px 20px;
     font-size: 0.9rem;
