@@ -1,9 +1,16 @@
 :root {
-    --bg-dark: #1a222c;
-    --text-main: #333333;
-    --text-muted: #555555;
-    --accent: #1a222c;
-    --border-light: #e5e7eb;
+    --bg-dark: #261738;
+    --hero-gradient: linear-gradient(135deg, #1f1230 0%, #3b1d61 58%, #532a7d 100%);
+    --page-bg: #f4f7f5;
+    --surface-bg: #ffffff;
+    --surface-sage: #eef3f0;
+    --text-main: #1e1726;
+    --text-muted: #524a5e;
+    --accent: #6d28d9;
+    --accent-hover: #5b21b6;
+    --accent-soft: #ede9fe;
+    --accent-border: #b79ced;
+    --border-light: #dce4df;
 }
 
 * {
@@ -16,6 +23,7 @@ html {
     scroll-behavior: smooth;
     font-family: 'Montserrat', sans-serif;
     color: var(--text-main);
+    background-color: var(--page-bg);
     line-height: 1.65;
 }
 
@@ -30,6 +38,7 @@ html {
     width: 100%;
     height: 100vh;
     min-height: 520px;
+    background: var(--hero-gradient);
     background-color: var(--bg-dark);
     display: flex;
     align-items: center;
@@ -63,7 +72,7 @@ html {
     font-size: clamp(1.1rem, 2.5vw, 1.75rem);
     font-weight: 300;
     margin-top: 8px;
-    color: #d1d5db;
+    color: #e9d5ff;
 }
 
 .header-icons {
@@ -112,7 +121,7 @@ html {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 4px 12px rgba(31, 18, 48, 0.25);
     transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
 }
 
@@ -136,7 +145,7 @@ html {
 }
 
 .header-links a:hover {
-    border-bottom-color: #ffffff;
+    border-bottom-color: #d8b4fe;
 }
 
 .down {
@@ -173,6 +182,7 @@ html {
     font-size: 2rem;
     margin-bottom: 56px;
     font-weight: 600;
+    color: var(--text-main);
 }
 
 .section-intro {
@@ -196,7 +206,8 @@ html {
     border-radius: 50%;
     object-fit: cover;
     margin-bottom: 24px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    border: 3px solid var(--surface-bg);
+    box-shadow: 0 8px 24px rgba(38, 23, 56, 0.14);
 }
 
 .user-details p {
@@ -212,14 +223,22 @@ html {
     text-align: center;
 }
 
+.pillar {
+    background-color: var(--surface-bg);
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 28px 22px;
+}
+
 .pillar h2 {
     font-size: 1.4rem;
     margin-bottom: 16px;
+    color: var(--text-main);
 }
 
 .pillar-icons {
-    font-size: 2.4rem;
-    color: var(--bg-dark);
+    font-size: 2.2rem;
+    color: var(--accent);
     margin-bottom: 16px;
     display: flex;
     justify-content: center;
@@ -268,8 +287,9 @@ html {
     aspect-ratio: 1 / 1;
     margin: 0 auto;
     overflow: hidden;
-    border-radius: 2px;
-    background-color: #f3f4f6;
+    border-radius: 6px;
+    border: 1px solid var(--border-light);
+    background-color: var(--surface-sage);
 }
 
 .project-thumb img {
@@ -283,7 +303,7 @@ html {
 .project-card:hover .project-thumb img,
 .project-card:focus-visible .project-thumb img {
     transform: scale(1.04);
-    filter: brightness(0.92);
+    filter: brightness(0.94);
 }
 
 .project-title {
@@ -299,7 +319,8 @@ html {
 
 .project-card:hover .project-title,
 .project-card:focus-visible .project-title {
-    color: var(--text-main);
+    color: var(--accent);
+    font-weight: 500;
 }
 
 /* CERTIFICATES SECTION */
@@ -321,14 +342,14 @@ html {
     padding: 20px 18px;
     border: 1px solid var(--border-light);
     border-radius: 8px;
-    background-color: #ffffff;
+    background-color: var(--surface-bg);
     transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .certificate-row:hover {
-    border-color: #a87b82;
+    border-color: var(--accent-border);
     transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 6px 18px rgba(38, 23, 56, 0.06);
 }
 
 .certificate-title {
@@ -353,18 +374,21 @@ html {
 .certificate-btn {
     display: inline-block;
     padding: 8px 16px;
-    border: 1px solid #a87b82;
+    border: 1px solid var(--accent-border);
     border-radius: 10px;
     font-size: 0.88rem;
-    color: #7c4d55;
+    font-weight: 500;
+    color: var(--accent);
+    background-color: transparent;
     text-decoration: none;
     white-space: nowrap;
-    transition: background-color 0.2s ease, color 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .certificate-btn:hover,
 .certificate-btn:focus-visible {
-    background-color: #7c4d55;
+    background-color: var(--accent);
+    border-color: var(--accent);
     color: #ffffff;
 }
 
@@ -373,6 +397,7 @@ html {
     padding: 8px 16px;
     font-size: 0.88rem;
     color: var(--text-muted);
+    background-color: var(--surface-sage);
     border: 1px solid var(--border-light);
     border-radius: 10px;
 }
@@ -404,7 +429,7 @@ html {
     padding: 14px 18px;
     border: 1px solid var(--border-light);
     border-radius: 8px;
-    background-color: #ffffff;
+    background-color: var(--surface-bg);
     font-size: 0.94rem;
     color: var(--text-muted);
     line-height: 1.5;
@@ -425,8 +450,9 @@ html {
 
 /* FOOTER */
 .footer {
+    background: var(--hero-gradient);
     background-color: var(--bg-dark);
-    color: #d1d5db;
+    color: #e9d5ff;
     text-align: center;
     padding: 28px 20px;
     font-size: 0.9rem;
