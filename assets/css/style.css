@@ -1,4 +1,5 @@
 :root {
+    --bg-dark: #1e1b4b;
     --hero-bg: linear-gradient(135deg, #1e1b4b 0%, #312e81 55%, #0369a1 100%);
     --page-bg: #f6f8fc;
     --surface-bg: #ffffff;
@@ -6,8 +7,9 @@
     --text-main: #111827;
     --text-muted: #4b5563;
     --accent: #d97706;
-    --accent-hover: #0369a1;
+    --accent-hover: #b45309;
     --accent-soft: #e0f2fe;
+    --accent-border: #f59e0b;
     --border-light: #dbe3ef;
 }
 
@@ -36,7 +38,7 @@ html {
     width: 100%;
     height: 100vh;
     min-height: 520px;
-    background: var(--hero-gradient);
+    background: var(--hero-bg);
     background-color: var(--bg-dark);
     display: flex;
     align-items: center;
@@ -70,7 +72,7 @@ html {
     font-size: clamp(1.1rem, 2.5vw, 1.75rem);
     font-weight: 300;
     margin-top: 8px;
-    color: #e9d5ff;
+    color: var(--accent-soft);
 }
 
 .header-icons {
@@ -119,7 +121,7 @@ html {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-    box-shadow: 0 4px 12px rgba(31, 18, 48, 0.25);
+    box-shadow: 0 4px 12px rgba(30, 27, 75, 0.25);
     transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
 }
 
@@ -143,7 +145,7 @@ html {
 }
 
 .header-links a:hover {
-    border-bottom-color: #d8b4fe;
+    border-bottom-color: var(--accent-border);
 }
 
 .down {
@@ -205,7 +207,7 @@ html {
     object-fit: cover;
     margin-bottom: 24px;
     border: 3px solid var(--surface-bg);
-    box-shadow: 0 8px 24px rgba(38, 23, 56, 0.14);
+    box-shadow: 0 8px 24px rgba(30, 27, 75, 0.14);
 }
 
 .user-details p {
@@ -287,7 +289,7 @@ html {
     overflow: hidden;
     border-radius: 6px;
     border: 1px solid var(--border-light);
-    background-color: var(--surface-sage);
+    background-color: var(--surface-subtle);
 }
 
 .project-thumb img {
@@ -317,7 +319,7 @@ html {
 
 .project-card:hover .project-title,
 .project-card:focus-visible .project-title {
-    color: var(--accent);
+    color: var(--accent-hover);
     font-weight: 500;
 }
 
@@ -347,7 +349,7 @@ html {
 .certificate-row:hover {
     border-color: var(--accent-border);
     transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(38, 23, 56, 0.06);
+    box-shadow: 0 6px 18px rgba(30, 27, 75, 0.06);
 }
 
 .certificate-title {
@@ -376,7 +378,7 @@ html {
     border-radius: 10px;
     font-size: 0.88rem;
     font-weight: 500;
-    color: var(--accent);
+    color: var(--accent-hover);
     background-color: transparent;
     text-decoration: none;
     white-space: nowrap;
@@ -395,7 +397,7 @@ html {
     padding: 8px 16px;
     font-size: 0.88rem;
     color: var(--text-muted);
-    background-color: var(--surface-sage);
+    background-color: var(--surface-subtle);
     border: 1px solid var(--border-light);
     border-radius: 10px;
 }
@@ -448,9 +450,9 @@ html {
 
 /* FOOTER */
 .footer {
-    background: var(--hero-gradient);
+    background: var(--hero-bg);
     background-color: var(--bg-dark);
-    color: #e9d5ff;
+    color: var(--accent-soft);
     text-align: center;
     padding: 28px 20px;
     font-size: 0.9rem;
