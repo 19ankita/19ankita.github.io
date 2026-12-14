@@ -1,16 +1,16 @@
 :root {
-    --bg-dark: #042f2e;
-    --hero-bg: linear-gradient(135deg, #042f2e 0%, #0f766e 58%, #0d9488 100%);
-    --page-bg: #f7faf9;
+    --bg-dark: #4c0519;
+    --hero-bg: linear-gradient(135deg, #4c0519 0%, #9f1239 55%, #ea580c 100%);
+    --page-bg: #fdf8f8;
     --surface-bg: #ffffff;
-    --surface-subtle: #f0fdfa;
-    --text-main: #132a29;
-    --text-muted: #4b6362;
-    --accent: #e11d48;
+    --surface-subtle: #ffe4e6;
+    --text-main: #2a0a14;
+    --text-muted: #6b4350;
+    --accent: #ea580c;
     --accent-hover: #be123c;
-    --accent-soft: #ffe4e6;
+    --accent-soft: #ffedd5;
     --accent-border: #fb7185;
-    --border-light: #d8e6e4;
+    --border-light: #f3d5dc;
 }
 
 * {
@@ -72,7 +72,7 @@ html {
     font-size: clamp(1.1rem, 2.5vw, 1.75rem);
     font-weight: 300;
     margin-top: 8px;
-    color: #ccfbf1;
+    color: #ffe4e6;
 }
 
 .header-icons {
@@ -86,7 +86,7 @@ html {
     color: #ffffff;
     width: 44px;
     height: 44px;
-    border: 1.5px solid rgba(255, 255, 255, 0.7);
+    border: 1.5px solid rgba(255, 255, 255, 0.75);
     border-radius: 50%;
     display: inline-flex;
     align-items: center;
@@ -121,7 +121,7 @@ html {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-    box-shadow: 0 4px 12px rgba(4, 47, 46, 0.25);
+    box-shadow: 0 4px 12px rgba(76, 5, 25, 0.25);
     transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
 }
 
@@ -145,7 +145,7 @@ html {
 }
 
 .header-links a:hover {
-    border-bottom-color: #99f6e4;
+    border-bottom-color: #fed7aa;
 }
 
 .down {
@@ -207,7 +207,7 @@ html {
     object-fit: cover;
     margin-bottom: 24px;
     border: 3px solid var(--surface-bg);
-    box-shadow: 0 8px 24px rgba(4, 47, 46, 0.14);
+    box-shadow: 0 8px 24px rgba(159, 18, 57, 0.16);
 }
 
 .user-details p {
@@ -349,7 +349,7 @@ html {
 .certificate-row:hover {
     border-color: var(--accent-border);
     transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(4, 47, 46, 0.06);
+    box-shadow: 0 6px 18px rgba(159, 18, 57, 0.08);
 }
 
 .certificate-title {
@@ -379,7 +379,7 @@ html {
     font-size: 0.88rem;
     font-weight: 500;
     color: var(--accent-hover);
-    background-color: transparent;
+    background-color: var(--surface-subtle);
     text-decoration: none;
     white-space: nowrap;
     transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
@@ -397,7 +397,7 @@ html {
     padding: 8px 16px;
     font-size: 0.88rem;
     color: var(--text-muted);
-    background-color: var(--surface-subtle);
+    background-color: var(--accent-soft);
     border: 1px solid var(--border-light);
     border-radius: 10px;
 }
@@ -452,7 +452,7 @@ html {
 .footer {
     background: var(--hero-bg);
     background-color: var(--bg-dark);
-    color: #ccfbf1;
+    color: #ffe4e6;
     text-align: center;
     padding: 28px 20px;
     font-size: 0.9rem;
