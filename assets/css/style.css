@@ -377,6 +377,52 @@ html {
     border-radius: 10px;
 }
 
+.achievements-block {
+    margin-top: 48px;
+    padding-top: 36px;
+    border-top: 1px solid var(--border-light);
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.achievements-heading {
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 20px;
+}
+
+.achievements-list {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+}
+
+.achievements-list li {
+    padding: 14px 18px;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-size: 0.94rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+.achievements-list li strong {
+    color: var(--text-main);
+    font-weight: 600;
+}
+
+.achievement-item--with-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
 /* FOOTER */
 .footer {
     background-color: var(--bg-dark);
