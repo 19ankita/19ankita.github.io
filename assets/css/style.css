@@ -332,6 +332,16 @@ html {
     font-size: 0.9rem;
 }
 
+@media (max-width: 768px) {
+    .header-links {
+        font-size: 0.95rem;
+    }
+
+    .header-links a {
+        margin: 0 6px;
+    }
+}
+
 /* RESPONSIVE BREAKPOINTS */
 @media (max-width: 1024px) {
     .projects-grid {
