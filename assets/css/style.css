@@ -263,54 +263,60 @@ html {
     color: var(--text-main);
 }
 
-/* CERTIFICATES SECTION — TWO-COLUMN ROWS */
+/* CERTIFICATES SECTION — 1 ROW, 4 COLUMNS */
 #certificates {
     border-top: 1px solid var(--border-light);
 }
 
 .certificates-list {
-    max-width: 820px;
-    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    align-items: stretch;
 }
 
 .certificate-row {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    gap: 32px;
-    padding: 24px 0;
-    border-bottom: 1px solid var(--border-light);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 22px 20px;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    background-color: #ffffff;
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.certificate-row:last-child {
-    border-bottom: none;
+.certificate-row:hover {
+    border-color: #a87b82;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
 }
 
 .certificate-title {
-    font-size: 1.25rem;
-    font-weight: 500;
-    line-height: 1.35;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.4;
     color: var(--text-main);
     margin-bottom: 8px;
 }
 
 .certificate-desc {
-    font-size: 0.96rem;
-    line-height: 1.6;
+    font-size: 0.9rem;
+    line-height: 1.5;
     color: var(--text-muted);
-    margin: 0;
+    margin-bottom: 20px;
 }
 
 .certificate-action {
-    flex-shrink: 0;
+    margin-top: auto;
 }
 
 .certificate-btn {
     display: inline-block;
-    padding: 9px 18px;
+    padding: 8px 16px;
     border: 1px solid #a87b82;
     border-radius: 10px;
-    font-size: 0.92rem;
+    font-size: 0.88rem;
     color: #7c4d55;
     text-decoration: none;
     white-space: nowrap;
@@ -364,10 +370,16 @@ html {
     }
 
 
-    .certificate-row {
-        grid-template-columns: 1fr;
-        gap: 16px;
-        padding: 20px 0;
+    @media (max-width: 1024px) {
+        .certificates-list {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 520px) {
+        .certificates-list {
+            grid-template-columns: 1fr;
+        }
     }
 
 }
